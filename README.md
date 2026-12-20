@@ -2,7 +2,12 @@
 
 A self-hosted file server in one binary. Browse, preview, upload and share files on local disks from a browser, a WebDAV client or the command line.
 
-![A folder of photos in filebox](docs/images/files.png)
+![A folder of photos in filebox](docs/images/files.webp)
+
+<p align="center">
+  <img src="docs/images/preview.webp" width="560" alt="A Markdown file open in the preview, with a table, a list and highlighted Go code">
+  <img src="docs/images/phone.webp" width="200" alt="The same photo folder on a phone, as a three-column grid with an upload button">
+</p>
 
 ## Features
 
